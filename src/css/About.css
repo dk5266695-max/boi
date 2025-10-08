@@ -1,0 +1,145 @@
+.about-section {
+  padding: 40px;
+  background-color: rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+  animation: slideFade 1s ease-out;
+}
+
+.about-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  align-items: center;
+}
+
+.about-image {
+  flex: 1;
+  text-align: center;
+}
+
+.about-profile {
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 20px;
+  border: 6px solid #ff00ff;
+  box-shadow: 0 0 30px #ff00ff, 0 0 60px #00ffff;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  animation: beastGlow 3s infinite alternate;
+}
+
+
+
+.about-text {
+  flex: 2;
+  color: #eee;
+}
+
+.about-text h2 {
+  color: #ffcc00;
+  margin-bottom: 10px;
+}
+
+.about-text h3 {
+  color: #00ffff;
+  margin-top: 20px;
+}
+
+.about-text ul {
+  list-style-type: square;
+  padding-left: 20px;
+}
+
+@keyframes beastGlow {
+  0% {
+    box-shadow: 0 0 30px #ff00ff, 0 0 60px #00ffff;
+    transform: rotate(-1deg) scale(1);
+  }
+  50% {
+    box-shadow: 0 0 50px #ff00ff, 0 0 80px #00ffff;
+    transform: rotate(1deg) scale(1.05);
+  }
+  100% {
+    box-shadow: 0 0 30px #ff00ff, 0 0 60px #00ffff;
+    transform: rotate(-1deg) scale(1);
+  }
+}
+/*this section slider*/
+
+.slider-container {
+  position: relative;
+  width: 100%;
+  max-width: 600px;
+  margin: 30px auto;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 0 20px #00ffff;
+}
+
+.slider-img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+.slider-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: #111;
+  color: #00ffff;
+  border: none;
+  font-size: 24px;
+  padding: 10px;
+  cursor: pointer;
+  z-index: 1;
+  transition: background 0.3s ease;
+}
+
+.slider-btn:hover {
+  background-color: #222;
+}
+
+.slider-btn.left {
+  left: 10px;
+}
+
+.slider-btn.right {
+  right: 10px;
+}
+
+.skills-section {
+  margin-top: 30px;
+  background-color: rgba(255, 255, 255, 0.08);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px #00ffff;
+}
+
+.skills-section h3 {
+  color: #ffcc00;
+  margin-bottom: 10px;
+  font-size: 24px;
+}
+
+.skills-section ul {
+  list-style-type: none;
+  padding-left: 0;
+  color: #eee;
+}
+
+.skills-section li {
+  margin: 10px 0;
+  font-size: 18px;
+  position: relative;
+  padding-left: 25px;
+}
+
+.skills-section li::before {
+  content: "🔥";
+  position: absolute;
+  left: 0;
+  top: 0;
+}

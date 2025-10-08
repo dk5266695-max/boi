@@ -1,0 +1,90 @@
+.contact-layout {
+  display: flex;
+  gap: 20px;
+  padding: 40px;
+  background-color: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  box-shadow: 0 0 30px #00ffff;
+}
+
+/* Left Slider */
+.contact-slider {
+  flex: 1;
+  background-color: rgba(255, 255, 255, 0.08);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #ff00ff;
+}
+
+.contact-slider h3 {
+  color: #ffcc00;
+  margin-bottom: 10px;
+}
+
+.contact-slider ul {
+  list-style: none;
+  padding: 0;
+}
+
+.contact-slider li {
+  margin: 10px 0;
+}
+
+.contact-slider a {
+  color: #00ffff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.contact-slider a:hover {
+  color: #ff00ff;
+}
+
+/* Middle Info */
+.contact-main {
+  flex: 2;
+  color: #eee;
+}
+
+.contact-main h2 {
+  color: #ffcc00;
+  margin-bottom: 20px;
+}
+
+.contact-main p {
+  margin: 10px 0;
+}
+
+.contact-main a {
+  color: #00ffff;
+  text-decoration: none;
+}
+
+.contact-main a:hover {
+  color: #ff00ff;
+}
+
+/* Footer About Summary */
+.contact-footer {
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 2px solid #00ffff;
+}
+
+.contact-footer h3 {
+  color: #ffcc00;
+  margin-bottom: 10px;
+}
+
+.contact-footer p {
+  color: #ccc;
+}
+
+/* Right Map */
+.contact-map {
+  flex: 2;
+  height: 300px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 0 20px #00ffff;
+}

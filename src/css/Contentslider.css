@@ -1,0 +1,47 @@
+.content-slider {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  box-shadow: 0 0 20px #00ffff;
+  color: #eee;
+  text-align: center;
+}
+
+.slider-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.slider-buttons button {
+  background-color: #111;
+  color: #00ffff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.slider-buttons button:hover {
+  background-color: #222;
+}
+
+.slider-buttons .active {
+  background-color: #ff00ff;
+  color: #fff;
+}
+
+.slider-content h3 {
+  color: #ffcc00;
+  margin-bottom: 10px;
+}
+
+.slider-content p {
+  font-size: 18px;
+  line-height: 1.6;
+}
